@@ -9,6 +9,14 @@ public class Student {
 		this.age = a;
 		
 	}
+	
+	public void getName() {
+		System.out.println(name);
+	}
+	
+	public void getAge() {
+		System.out.println(age);
+	}
 	public static void main(String[] Args) {
 		
 	}
